@@ -15,12 +15,12 @@ Built with semantic **HTML5**, modular **CSS3**, **Vanilla JavaScript**, and lig
 ## Screenshots
 
 - **Desktop View:**
-  [Desktop View](assets/screenshots/image.png)
-  [Desktop View](assets/screenshots/image-2.png)
-  [Desktop View](assets/screenshots/image-3.png)
+  ![Desktop View](assets/screenshots/image.png)
+  ![Desktop View](assets/screenshots/image-2.png)
+  ![Desktop View](assets/screenshots/image-3.png)
 - **Mobile View:**
-  [Desktop View](assets/screenshots/image-4.png)
-  [Desktop View](assets/screenshots/image-5.png)
+  ![Desktop View](assets/screenshots/image-4.png)
+  ![Desktop View](assets/screenshots/image-5.png)
 
 ---
 
